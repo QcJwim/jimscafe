@@ -14,11 +14,11 @@ Les visuels (logo, fond, 8 photos) sont à la racine, à côté de `index.html` 
 
 ## GitHub Pages
 
-1. Créer un dépôt (par exemple `jimscafe`) et y uploader tout le contenu de ce dossier **à la racine** (`index.html`, `styles.css`, `app.js`, `README.md` et les images).
-2. Dans **Settings → Pages**, choisir **Deploy from a branch** → `main` → `/ (root)`.
-3. Le site sera disponible à `https://<utilisateur>.github.io/<nom-du-depot>/`.
+Dépôt : `QcJwim/jimscafe` (public), publié depuis `main` / `/ (root)`.
 
-Tous les liens internes et les images sont relatifs : ça fonctionne aussi bien à la racine que dans un sous-dossier.
+Site en ligne : **https://qcjwim.github.io/jimscafe/**
+
+Tous les liens internes et les images sont relatifs au chemin du dépôt.
 
 ## Modifier le site
 

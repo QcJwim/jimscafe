@@ -9,8 +9,9 @@ Refonte du site https://brand.page/jimscafe en page unique statique (HTML / CSS 
 - Téléphone : 819 531 3843
 - Avis Google, Facebook, Instagram, LIVE (Twitch)
 - Galerie « NOS ÉVÉNEMENTS 📸🍪☕ » : les 8 photos d'origine
+- Section menu : boissons chaudes, glacées, extras et sirops (sans prix pour l'instant), illustrées avec les emoji fournis
 
-Les visuels (logo, fond, 8 photos) sont à la racine, à côté de `index.html` : le site n'a aucune dépendance vers BrandCrowd. Seules les polices Google Fonts sont chargées en ligne.
+Les visuels (logo, fond, 8 photos et icônes du menu) sont à la racine, à côté de `index.html` : le site n'a aucune dépendance vers BrandCrowd. Seules les polices Google Fonts sont chargées en ligne.
 
 ## GitHub Pages
 
